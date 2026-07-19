@@ -2,10 +2,10 @@
 session_start();
 
 // Connexion à la base de données
-$host = 'localhost';
-$dbname = 'merizon_rdv';
-$user = 'root';
-$pass = '';
+$host = 'sql104.infinityfree.com';
+$dbname = 'if0_42449150_merizon_rdv';
+$user = 'if0_42449150';
+$pass = 'Merizon2026';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $pass);
